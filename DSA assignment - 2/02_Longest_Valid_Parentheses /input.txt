@@ -1,0 +1,3 @@
+Example 1: s = "(()"
+Example 2: s = ")()())"
+Example 3: s = ""
