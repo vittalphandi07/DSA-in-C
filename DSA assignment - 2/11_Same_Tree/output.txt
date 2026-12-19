@@ -1,0 +1,3 @@
+Example 1: true
+Example 2: false
+Example 3: false
