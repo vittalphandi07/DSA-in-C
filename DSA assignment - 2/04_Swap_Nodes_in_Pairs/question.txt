@@ -1,0 +1,5 @@
+QUESTION 4: Swap Nodes in Pairs
+
+Given a linked list, swap every two adjacent nodes and return its head. Do not modify node values; only the nodes themselves may be changed.
+
+Constraints: Number of nodes is in [0, 100]; 0 <= Node.val <= 100.
