@@ -1,0 +1,5 @@
+QUESTION 12: Recover Binary Search Tree
+
+You are given the root of a binary search tree (BST), where the values of exactly two nodes were swapped by mistake. Recover the tree without changing its structure.
+
+Constraints: Number of nodes is in [2, 1000]; -2^31 <= Node.val <= 2^31 - 1.
