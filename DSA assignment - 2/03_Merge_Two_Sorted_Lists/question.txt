@@ -1,0 +1,5 @@
+QUESTION 3: Merge Two Sorted Lists
+
+You are given the heads of two sorted linked lists list1 and list2. Merge the two lists into one sorted list. The merged list must contain all original nodes, with their links rearranged so that the values are in non-decreasing order. Return the head of the merged linked list.
+
+Constraints: The total number of nodes is in [0, 50]; -100 <= Node.val <= 100; both lists are sorted in non-decreasing order.
