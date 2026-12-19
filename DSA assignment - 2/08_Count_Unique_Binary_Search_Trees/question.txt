@@ -1,0 +1,5 @@
+QUESTION 8: Count Unique Binary Search Trees
+
+Given an integer n, return the number of structurally unique BSTs (binary search trees) which have exactly n nodes with unique values from 1 to n.
+
+Constraint: 1 <= n <= 19.
