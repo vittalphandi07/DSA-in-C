@@ -1,0 +1,5 @@
+QUESTION 6: Remove Duplicates from Sorted List
+
+Given the head of a sorted linked list, delete all duplicates such that each element appears only once. Return the linked list sorted as well.
+
+Constraints: Number of nodes is in [0, 300]; -100 <= Node.val <= 100; the list is sorted in ascending order.
