@@ -1,0 +1,5 @@
+QUESTION 11: Same Tree
+
+Given the roots of two binary trees p and q, check whether they are the same. Two binary trees are the same if they are structurally identical and their nodes have the same values.
+
+Constraints: Number of nodes in both trees is in [0, 100]; -10^4 <= Node.val <= 10^4.
