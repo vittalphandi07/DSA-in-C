@@ -1,0 +1,4 @@
+Example 1: head = [1,2,3,4]
+Example 2: head = []
+Example 3: head = [1]
+Example 4: head = [1,2,3]
