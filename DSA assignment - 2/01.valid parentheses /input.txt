@@ -1,0 +1,5 @@
+Example 1: s = "()"
+Example 2: s = "()[]{}"
+Example 3: s = "(]"
+Example 4: s = "([])"
+Example 5: s = "([)]"
